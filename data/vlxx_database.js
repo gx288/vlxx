@@ -104375,5 +104375,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/4CCSxXQEdkR/s1"
       }
     }
+  },
+  {
+    "id": "3262",
+    "title": "Chủ tiệm spa gạ địt khách nữ thiếu thốn tình dục",
+    "source_url": "https://vlxx.net/video/chu-tiem-spa-ga-dit-khach-nu-thieu-thon-tinh-duc/3262/",
+    "thumbnail": "https://vlxx.net/img/3262.jpg",
+    "ribbon": "Vietsub",
+    "views": 53100,
+    "likes": 101,
+    "dislikes": 26,
+    "rating": 80.0,
+    "video_code": "ADN-110",
+    "description": "Risa đang sống cùng người chồng luôn yêu thương cô hết mực. Trong mắt người khác, Risa đang có một cuộc sống vô cùng viên mãn. Chỉ có điều, chồng của Risa luôn bận rộn chuyện công việc, thời gian dành cho cô không còn được như lúc ban đầu, cũng đã lâu rồi hai vợ chồng không còn làm tình.\r\nSau thời gian làm việc nhà, Risa cùng bạn thân là Yuuko đến một tiệm spa thẩm mỹ mới mở để làm đẹp.\r\nChủ tiệm là Okada, một người đàn ông lịch thiệp, có vẻ ngoài vô cùng hấp dẫn phái nữ. Ngay từ lần đầu được gặp Risa, anh ta đã bị vẻ đẹp và khí chất của cô cuốn hút, lập tức chủ động tiếp cận cô. Okada mời Risa đi uống cà phê, sau đó ngỏ lời mời cô về làm việc tại tiệm spa. Risa từ chối vì không có kinh nghiệm và đã có gia đình.\r\nOkada không từ bỏ, anh ta tìm đến tận nhà Risa để xin lỗi và tiếp tục thuyết phục cô. Trong một lần Risa đến tiệm spa, anh ta lợi dụng sự cô đơn và thiếu thốn tình cảm của Risa để cưỡng dâm cô. Ban đầu Risa phản kháng mạnh mẽ, liên tục nói \"không được\", nhưng cô dần dần bị cuố...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-02T21:34:17Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03262.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/nXczjjRC7Xw/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03262.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/nXczjjRC7Xw/s2"
+      }
+    }
   }
 ];
