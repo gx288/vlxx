@@ -98,7 +98,13 @@ def load_existing_progress():
         try:
             with open(OUTPUT_JSON, 'r', encoding='utf-8') as f:
                 data = json.load(f)
-                return {item['source_url']: item for item in data}
+                db = {}
+                for item in data:
+                    norm_src = normalize_url(item.get('source_url', ''))
+                    if norm_src:
+                        item['source_url'] = norm_src
+                        db[norm_src] = item
+                return db
         except Exception as e:
             print(f"[*] Warning: Could not parse existing output file ({e}). Starting fresh.")
     return {}

@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 import threading
 import queue
 import time
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, urlunparse
 import gspread
 from oauth2client.service_account import ServiceAccountCredentials
 import pandas as pd
@@ -28,6 +28,32 @@ def http_get(url, timeout=15):
     if USE_CFFI:
         return cffi_requests.get(url, headers=DEFAULT_HEADERS, impersonate="chrome120", timeout=timeout, allow_redirects=True)
     return requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout, allow_redirects=True)
+
+
+def normalize_link_domain(url, active_domain):
+    """Rewrite legacy vlxx.* URLs to the current live active_domain."""
+    if not url or url == 'N/A':
+        return url
+    try:
+        p = urlparse(url)
+        target = urlparse(active_domain)
+        if p.netloc and target.netloc and p.netloc.lower().startswith("vlxx.") and p.netloc.lower() != target.netloc.lower():
+            return urlunparse(p._replace(scheme=target.scheme or 'https', netloc=target.netloc))
+    except Exception:
+        pass
+    return url
+
+
+def persist_domain(config, new_dom):
+    if config.get('DOMAIN', '').rstrip('/').lower() == new_dom.rstrip('/').lower():
+        return
+    print(f"[INFO] Updating DOMAIN in config.json: {config.get('DOMAIN')} -> {new_dom}")
+    config['DOMAIN'] = new_dom
+    try:
+        with open('config.json', 'w', encoding='utf-8') as f:
+            json.dump(config, f, ensure_ascii=False, indent=2)
+    except Exception as ex:
+        print(f"[WARN] Could not persist updated DOMAIN to config.json: {ex}")
 
 # Locks
 sheets_lock = threading.Lock()
@@ -95,12 +121,7 @@ def scrape_page(page_num, config, update_global=True, debug=False):
         if p_final.scheme and p_final.netloc and p_final.netloc.lower() != p_orig.netloc.lower():
             new_dom = f"{p_final.scheme}://{p_final.netloc}"
             print(f"[INFO] Domain redirect detected: {config['DOMAIN']} -> {new_dom}")
-            config['DOMAIN'] = new_dom
-            try:
-                with open('config.json', 'w', encoding='utf-8') as f:
-                    json.dump(config, f, ensure_ascii=False, indent=2)
-            except Exception as ex:
-                print(f"[WARN] Could not persist updated DOMAIN to config.json: {ex}")
+            persist_domain(config, new_dom)
     video_data = []
     for item in items:
         video_id = item.get('id', '').replace('video-', '') if item.get('id') else 'N/A'
@@ -135,15 +156,35 @@ def scrape_page(page_num, config, update_global=True, debug=False):
                     all_video_data.append(data)
     return video_data
 
-# Check if page 1 has new videos by comparing video IDs
+# Check if page 1 has new videos by comparing video IDs (with automatic fallback domain discovery)
 def has_new_videos_page1(config):
     existing_ids = {str(v['id']) for v in all_video_data if v['id'] != 'N/A'}  # Ensure string
     print(f"Existing IDs count: {len(existing_ids)}")
     temp_video_data = scrape_page(1, config, update_global=False, debug=True)  # Don't modify global data
+
+    # If primary DOMAIN failed (expired/SSL mismatch/no redirect), probe FALLBACK_DOMAINS automatically
+    if not temp_video_data:
+        candidates = []
+        for d in config.get('FALLBACK_DOMAINS', []):
+            d_clean = d.rstrip('/')
+            if d_clean.lower() != config.get('DOMAIN', '').rstrip('/').lower() and d_clean not in candidates:
+                candidates.append(d_clean)
+        for cand in candidates:
+            print(f"[INFO] Probing fallback domain: {cand} ...")
+            old_dom = config['DOMAIN']
+            config['DOMAIN'] = cand
+            cand_data = scrape_page(1, config, update_global=False, debug=True)
+            if cand_data:
+                print(f"[OK] Found live working domain: {config['DOMAIN']} ({len(cand_data)} items on page 1)")
+                persist_domain(config, config['DOMAIN'])
+                temp_video_data = cand_data
+                break
+            config['DOMAIN'] = old_dom
+
     new_ids = {str(v['id']) for v in temp_video_data if v['id'] != 'N/A'}  # Ensure string
     print(f"IDs found on page 1 ({len(new_ids)}): {sorted(new_ids, reverse=True)[:10]}")
     if not new_ids:
-        raise RuntimeError(f"Trang 1 ({config.get('DOMAIN')}) không trả về video nào — domain chết, bị chặn hoặc đổi cấu trúc HTML!")
+        raise RuntimeError(f"Trang 1 ({config.get('DOMAIN')}) và toàn bộ FALLBACK_DOMAINS không trả về video nào!")
     new_videos = new_ids - existing_ids
     print(f"New video IDs detected ({len(new_videos)}): {sorted(new_videos, reverse=True)}")
     return bool(new_videos)
@@ -187,7 +228,9 @@ def convert_rating(rating_str):
         return 0
 
 # Scrape detail page
-def scrape_detail(detail_link):
+def scrape_detail(detail_link, active_domain=None):
+    if active_domain:
+        detail_link = normalize_link_domain(detail_link, active_domain)
     try:
         response = http_get(detail_link, timeout=15)
         if response.status_code != 200:
@@ -226,7 +269,7 @@ def detail_worker(config):
             if detail_link is None:
                 detail_queue.task_done()
                 break
-            detail_data = scrape_detail(detail_link)
+            detail_data = scrape_detail(detail_link, config.get('DOMAIN'))
             if detail_data:
                 print(f"Scraped: {detail_link}")
                 with sheets_lock:
@@ -319,10 +362,10 @@ def main():
         t.join()
     # Step 4: Prepare pending details
     if has_new:
-        pending_links = [video['link'] for video in all_video_data if video.get('link', 'N/A') != 'N/A']
+        pending_links = [normalize_link_domain(video['link'], config['DOMAIN']) for video in all_video_data if video.get('link', 'N/A') != 'N/A']
         steps.append("Quét details cho toàn bộ video.")
     else:
-        pending_links = [video['link'] for video in all_video_data if video.get('page', 0) <= 3 and video.get('link', 'N/A') != 'N/A']
+        pending_links = [normalize_link_domain(video['link'], config['DOMAIN']) for video in all_video_data if video.get('page', 0) <= 3 and video.get('link', 'N/A') != 'N/A']
         steps.append("Quét details cho video ở 3 trang đầu.")
     pending_links = list(set(pending_links))  # Remove duplicates
     print(f"Total detail links to scrape: {len(pending_links)}")
