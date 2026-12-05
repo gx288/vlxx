@@ -104407,5 +104407,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/nXczjjRC7Xw/s2"
       }
     }
+  },
+  {
+    "id": "3263",
+    "title": "Làm vợ hàng xóm khi chồng vắng nhà",
+    "source_url": "https://vlxx.net/video/lam-vo-hang-xom-khi-chong-vang-nha/3263/",
+    "thumbnail": "https://vlxx.net/img/3263.jpg",
+    "ribbon": "Vietsub",
+    "views": 616,
+    "likes": 1,
+    "dislikes": 1,
+    "rating": 50.0,
+    "video_code": "ADN-219",
+    "description": "Vợ chồng Natsuki sống trong khu tập thể của công ty. Chồng của Natsuki luôn bận rộn với công việc, lại thường vô tâm, không quan tâm nhiều đến người vợ vô cùng xinh đẹp của mình. Đã lâu rồi không được chồng động vào người, Natsuki đành phải thủ dâm để vơi đi cơn nứng đang hành hạ mình mỗi ngày.\r\nHôm nay vợ chồng nhà Negishi chuyển đến ngay sát vách gia đình Natsuki. Người chồng tên là Takayuki, là nhà văn tự do thất bại, thu nhập gần như không có, hay hút thuốc. Người vợ làm cùng một phòng ban với chồng của Natsuki, là người vô cùng tài giỏi, nhưng tính cách lại có hơi gay gắt một chút, thường xuyên trách mắng chồng mình.\r\nHai con người cô đơn đều cùng ở nhà, thường xuyên gặp mặt nhau rồi nảy sinh một chút tình cảm với đối phương, cuối cùng dẫn tới vượt quá giới hạn.\r\nKhi chồng của Natsuki và vợ của Takayuki cùng phải đi công tác xa trong vài ngày, hai người đã không cần phải lo sợ gì nữa. Takayuki sang sống tại nhà Natsuki, ăn cơm cô nấu, tắm chung với cô, cùng cô mây mưa trên chiếc g...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-05T07:26:40Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03263.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/gIOi7JcSRrl/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03263.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/gIOi7JcSRrl/s2"
+      }
+    }
   }
 ];
