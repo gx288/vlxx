@@ -104535,5 +104535,69 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/KxxM5jfIq8a/s2"
       }
     }
+  },
+  {
+    "id": "3267",
+    "title": "Móc lồn vợ bạn",
+    "source_url": "https://vlxx.limo/video/moc-lon-vo-ban/3267/",
+    "thumbnail": "https://vlxx.limo/img/3267.jpg",
+    "ribbon": "Uncen",
+    "views": 216300,
+    "likes": 234,
+    "dislikes": 99,
+    "rating": 70.0,
+    "video_code": "1PON-080726_001",
+    "description": "Móc lồn vợ bạn",
+    "actress": "Hina Sakurai",
+    "date": null,
+    "extracted_at": "2026-12-11T14:51:08Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03267.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/uSAr6R92QpD/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03267.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/uSAr6R92QpD/s2"
+      }
+    }
+  },
+  {
+    "id": "3268",
+    "title": "Chồng đi làm, vợ ở nhà địt nhau với người giúp việc",
+    "source_url": "https://vlxx.limo/video/chong-di-lam-vo-o-nha-dit-nhau-voi-nguoi-giup-viec/3268/",
+    "thumbnail": "https://vlxx.limo/img/3268.jpg",
+    "ribbon": "Uncen",
+    "views": 137500,
+    "likes": 148,
+    "dislikes": 61,
+    "rating": 71.0,
+    "video_code": "1PON-080826_001",
+    "description": "Chồng đi làm, vợ ở nhà địt nhau với người giúp việc",
+    "actress": "Kanami Uno",
+    "date": null,
+    "extracted_at": "2026-12-11T14:51:08Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03268.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/FLzQ6JvMo6Q/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03268.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/FLzQ6JvMo6Q/s2"
+      }
+    }
   }
 ];
