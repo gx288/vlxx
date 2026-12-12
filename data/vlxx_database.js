@@ -104599,5 +104599,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/FLzQ6JvMo6Q/s2"
       }
     }
+  },
+  {
+    "id": "3269",
+    "title": "Phát hiện cô hàng xóm kiêu kỳ làm ở tiệm kích dục",
+    "source_url": "https://vlxx.limo/video/phat-hien-co-hang-xom-kieu-ky-lam-o-tiem-kich-duc/3269/",
+    "thumbnail": "https://vlxx.limo/img/3269.jpg",
+    "ribbon": "Vietsub",
+    "views": 164300,
+    "likes": 182,
+    "dislikes": 70,
+    "rating": 72.0,
+    "video_code": "MEYD-280",
+    "description": "Saeko đang sống cùng người chồng làm nhân viên bình thường. Để có tiền mua những bộ đồ mới ra mắt, giữ thể diện trước mặt người khác, Saeko đã giấu chồng đi làm thêm tại tiệm mát-xa nệm kích dục.\r\nCông việc này khiến Saeko thường xuyên cảm thấy bức bối và trở nên cáu gắt. Cậu hàng xóm hút thuốc ở ngoài ban công khiến mùi thuốc lá ám vào quần áo của Saeko, cô liền mắng cậu ta một trận thậm tệ, bắt cậu ta phải xin lỗi.\r\nVì không được hút thuốc nên cậu hàng xóm đặt lịch hẹn một buổi mát-xa nệm kích dục để xả hết bức bối trong người, ai ngờ lại gặp được cô hàng xóm vừa mới mắng mình đang làm việc ở đây!\r\nNắm được nhược điểm này, cậu ta liền chụp ảnh Saeko, dùng những bức ảnh đó để bắt cô phải ngoan ngoãn nghe lời, thậm chí bắt cô cho cậu ta đụ trần bắn trong dù trong tiệm nghiêm cấm chuyện này!\r\nKhông chỉ ở tiệm, cậu ta còn bắt Saeko cho cậu ta đụ miễn phí mỗi khi cậu ta muốn, từ việc đụ ở nhà cậu ta, cho tới đụ cô ở ngay bên cạnh người chồng đang ngủ say!",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-12T14:38:38Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03269.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/HkGLoW00unr/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03269.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/HkGLoW00unr/s2"
+      }
+    }
   }
 ];
