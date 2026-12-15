@@ -104631,5 +104631,37 @@
         "embed_url": "https://play.vlstream.net/embed/HkGLoW00unr/s2"
       }
     }
+  },
+  {
+    "id": "3270",
+    "title": "Vợ ngây thơ thèm địt hai người làm may mắn",
+    "source_url": "https://vlxx.rich/video/vo-ngay-tho-them-dit-hai-nguoi-lam-may-man/3270/",
+    "thumbnail": "https://vlxx.rich/img/3270.jpg",
+    "ribbon": "Vietsub",
+    "views": 224800,
+    "likes": 257,
+    "dislikes": 118,
+    "rating": 69.0,
+    "video_code": "SSPD-144",
+    "description": "Reiko từ nhỏ đã là cành vàng lá ngọc, luôn sống trong sự bảo bọc của gia đình. Lớn lên thì kết hôn với một người chồng quyền quý, nên Reiko vô cùng ngây thơ, thuần khiết, gần như không biết nhiều về sự đời.\r\nTuy vậy, cuộc sống hôn nhân của hai người lại chưa từng được trọn vẹn do người chồng quá khuôn phép, cứng nhắc trong chuyện chăn gối.\r\nCô người làm Shino cảm thấy ghen tị với Reiko nên đã bày mưu hãm hại cô. Nhân dịp người chồng đi công tác nước ngoài, Shino đã lợi dụng sự ngây ngô và thiếu hiểu biết sự đời của Reiko để cho gã làm vườn Sanada tiếp cận, cưỡng bức và từng bước đánh thức bản năng nhục dục bên trong cô. Khi Shino đem chuyện này nói cho ông chủ biết sau chuyến công tác, người chồng vì quá tin tưởng vào sự trong sạch của vợ nên đã giận dữ sa thải Shino.\r\nMất đi sự giám sát, cộng thêm việc bị chồng từ chối những tò mò về tình dục của mình, Reiko ngày càng lún sâu vào mối quan hệ vụng trộm với Sanada và thêm cả tên quản gia Sonoda, đắm chìm hoàn toàn trong cảm giác khoái l...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-15T19:23:31Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03270.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/b7jvh8ggNUb/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03270.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/b7jvh8ggNUb/s2"
+      }
+    }
   }
 ]
