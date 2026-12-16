@@ -104663,5 +104663,37 @@
         "embed_url": "https://play.vlstream.net/embed/b7jvh8ggNUb/s2"
       }
     }
+  },
+  {
+    "id": "3271",
+    "title": "Địt banh lồn em nyc trong khách sạn",
+    "source_url": "https://vlxx.rich/video/dit-banh-lon-em-nyc-trong-khach-san/3271/",
+    "thumbnail": "https://vlxx.rich/img/3271.jpg",
+    "ribbon": "Uncen",
+    "views": 76000,
+    "likes": 136,
+    "dislikes": 41,
+    "rating": 77.0,
+    "video_code": "CRB-041516-138",
+    "description": "Địt banh lồn em nyc trong khách sạn",
+    "actress": "Yua Ariga",
+    "date": null,
+    "extracted_at": "2026-12-16T11:39:52Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03271.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/eWlyrSOOVoS/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03271.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/eWlyrSOOVoS/s2"
+      }
+    }
   }
 ]
