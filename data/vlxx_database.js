@@ -104759,5 +104759,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/R6-DqykCMsu/s2"
       }
     }
+  },
+  {
+    "id": "3273",
+    "title": "Cô vợ thiếu thốn tình dục và cậu thanh niên may mắn",
+    "source_url": "https://vlxx.luxe/video/co-vo-thieu-thon-tinh-duc-va-cau-thanh-nien-may-man/3273/",
+    "thumbnail": "https://vlxx.luxe/img/3273.jpg",
+    "ribbon": "Vietsub",
+    "views": 275200,
+    "likes": 267,
+    "dislikes": 152,
+    "rating": 64.0,
+    "video_code": "SSPD-137",
+    "description": "Kyouko đang sống cùng người chồng hết mực yêu thương mình. Tuy vậy, vì quá bận rộn với chuyện công việc nên vợ chồng Kyouko từ lâu đã không còn làm chuyện vợ chồng nữa.\r\nTại nơi làm thêm, Kyouko được cô đồng nghiệp Saitou giới thiệu làm quen với Yamazaki - một cựu tuyển thủ bóng bầu dục trẻ trung, mạnh mẽ, mà theo như Saitou nói là \"trông đã thấy rất giỏi khoản tình dục\".\r\nNhân dịp chồng của Kyouko đi công tác xa, cả ba cùng đi uống rượu rồi tiếp tục uống tăng hai ở nhà Yamazaki.\r\nLợi dụng lúc Saitou đang say và ngủ thiếp đi, Yamazaki bày tỏ rằng bản thân đã bị vẻ đẹp của Kyouko hấp dẫn ngay từ lần đầu tiên được gặp cô, sau đó mạnh mẽ chiếm lấy cơ thể vô cùng quyến rũ của cô.\r\nDù ban đầu có kháng cự một cách yếu ớt, nhưng Kyouko cũng không thể cưỡng lại được cơn nứng đang rạo rực và nhanh chóng buông xuôi, trao thân cho chàng trai trẻ.\r\nKhi trở về nhà, Kyouko vẫn làm một người vợ hiền thục, thậm chí còn chu đáo với chồng hơn vì cảm thấy có lỗi với anh. Thế nhưng, khoái cảm mãnh liệt mà...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-19T04:54:43Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03273.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/gXHPv-Fw_cb/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03273.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/gXHPv-Fw_cb/s2"
+      }
+    }
   }
 ];
