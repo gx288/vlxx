@@ -104791,5 +104791,37 @@
         "embed_url": "https://play.vlstream.net/embed/gXHPv-Fw_cb/s2"
       }
     }
+  },
+  {
+    "id": "3274",
+    "title": "Hấp diêm hai mẹ con cô bạn cùng lớp",
+    "source_url": "https://vlxx.luxe/video/hap-diem-hai-me-con-co-ban-cung-lop/3274/",
+    "thumbnail": "https://vlxx.luxe/img/3274.jpg",
+    "ribbon": "Vietsub",
+    "views": 522100,
+    "likes": 654,
+    "dislikes": 308,
+    "rating": 68.0,
+    "video_code": "WANZ-509",
+    "description": "Từ khi bố qua đời, hai mẹ con Asahi và Ayane sống lương tựa vào nhau.\r\nMột ngày nọ, Ayane được một người bạn cùng lớp tỏ tình. Ayane rất vui vì tình cảm của đối phương dành cho mình, nhưng cô thực sự không có tình cảm với cậu nên đã từ chối. Ayane đâu ngờ được, đây chính là khởi đầu cho bi kịch của mẹ con cô.\r\nTình cảm méo mó của hắn đã khiến hắn nảy sinh suy nghĩ muốn cưỡng bức Ayane! Nghĩ là làm, hắn bám đuôi Ayane và theo cô về tận nhà, sau đó đột nhập vào trong và cưỡng bức cô! Khi Asahi trở về và phát hiện ra, hắn dùng những bức ảnh đã chụp được để uy hiếp, ép buộc cả hai mẹ con phải phục tùng hắn...",
+    "actress": "Asahi Mizuno",
+    "date": null,
+    "extracted_at": "2026-12-21T05:14:46Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03274.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/RuKWGZUZghr/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03274.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/RuKWGZUZghr/s2"
+      }
+    }
   }
 ]
