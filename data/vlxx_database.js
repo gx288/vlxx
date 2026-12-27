@@ -104887,5 +104887,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/tieziRAo5my/s2"
       }
     }
+  },
+  {
+    "id": "3277",
+    "title": "Chồng mải tăng ca, bố chồng thay con trai thoả mãn con dâu",
+    "source_url": "https://vlxx.luxe/video/chong-mai-tang-ca-bo-chong-thay-con-trai-thoa-man-con-dau/3277/",
+    "thumbnail": "https://vlxx.luxe/img/3277.jpg",
+    "ribbon": "Vietsub",
+    "views": 98000,
+    "likes": 132,
+    "dislikes": 56,
+    "rating": 70.0,
+    "video_code": "ADN-179",
+    "description": "Sau khi Keisuke được chuyển công tác về quê nhà, vợ chồng anh dọn về sống chung với bố chồng trong căn nhà rộng lớn. Ban đầu, cuộc sống diễn ra vô cùng êm ấm. Bố chồng vui mừng vì có người bầu bạn sau thời gian dài cô quạnh, còn Kayo chu đáo chăm lo việc nhà và cơm nước.\r\nTuy nhiên, Keisuke liên tục tăng ca, thậm chí làm việc thâu đêm và bỏ mặc vợ ở nhà một mình. Lợi dụng sự vắng mặt của con trai, người bố chồng đã phớt lờ những lời van xin, phản kháng của Kayo để cưỡng bức cô, đổ lỗi cho sự vô tâm của Keisuke, cho rằng bản thân đang thay con trai xoa dịu nỗi cô đơn của con dâu.\r\nKeisuke hoàn toàn không hề hay biết gì về chuyện này, anh vẫn hết lòng ngưỡng mộ bố, cảm thấy vui vẻ khi trông bố mình ngày càng tràn đầy sức sống. Khi nghe bố nói rằng nhờ con dâu giúp ông phấn chấn hơn, Keisuke đã quay sang cảm ơn Kayo mà không hề biết rằng, bố anh tốt hơn là nhờ được đụ vợ mình mỗi ngày...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-27T05:29:02Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03277.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/y8Gcz6fBgcM/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03277.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/y8Gcz6fBgcM/s2"
+      }
+    }
   }
 ];
