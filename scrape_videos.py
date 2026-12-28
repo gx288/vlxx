@@ -106,11 +106,11 @@ def scrape_page(page_num, config, update_global=True, debug=False):
             print(f"[ERROR] Request failed on page {page_num} ({url}): {type(e).__name__}: {e}")
         return []
     soup = BeautifulSoup(response.text, 'html.parser')
-    items = soup.find_all('div', class_='video-item')
+    items = soup.find_all('div', class_='vcard') or soup.find_all('div', class_='video-item')
     if not items:
         if debug:
             t_txt = soup.title.get_text(strip=True) if soup.title else "(no title)"
-            print(f"[ERROR] 0 'div.video-item' elements found on {response.url} | title={t_txt!r} | snippet={response.text[:250].replace(chr(10), ' ')!r}")
+            print(f"[ERROR] 0 'div.vcard'/'div.video-item' elements found on {response.url} | title={t_txt!r} | snippet={response.text[:250].replace(chr(10), ' ')!r}")
         if not debug:
             stop_scraping = True
         return []
@@ -131,11 +131,11 @@ def scrape_page(page_num, config, update_global=True, debug=False):
         title = a_tag.get('title', 'N/A') if a_tag else 'N/A'
         link = urljoin(config['DOMAIN'], a_tag.get('href', 'N/A')) if a_tag else 'N/A'
        
-        img_tag = item.find('img', class_='video-image')
+        img_tag = item.find('img', class_='video-image') or item.find('img')
         thumbnail = img_tag.get('data-original', img_tag.get('src', 'N/A')) if img_tag else 'N/A'
         thumbnail = urljoin(config['DOMAIN'], thumbnail) if thumbnail != 'N/A' and not thumbnail.startswith('http') else thumbnail
        
-        ribbon_div = item.find('div', class_='ribbon')
+        ribbon_div = item.find('span', class_='vcard-badge') or item.find('div', class_='ribbon')
         ribbon = ribbon_div.text.strip() if ribbon_div else 'N/A'
        
         data = {
