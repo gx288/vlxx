@@ -104919,5 +104919,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/y8Gcz6fBgcM/s2"
       }
     }
+  },
+  {
+    "id": "3278",
+    "title": "Vợ mở tiệm spa tại nhà và tên hàng xóm đê tiện",
+    "source_url": "https://vlxx.luxe/video/vo-mo-tiem-spa-tai-nha-va-ten-hang-xom-de-tien/3278/",
+    "thumbnail": "https://vlxx.luxe/img/3278.jpg",
+    "ribbon": "Vietsub",
+    "views": 625200,
+    "likes": 727,
+    "dislikes": 330,
+    "rating": 69.0,
+    "video_code": "PRWF-017",
+    "description": "Sora có một cuộc sống hôn nhân hạnh phúc bên người chồng hiền lành, yêu thương vợ hết mực. Tận dụng kinh nghiệm sẵn có và tiền tiết kiệm từ thời độc thân, cô được chồng ủng hộ mở một tiệm spa nhỏ tại nhà. Ban đầu, khách hàng chủ yếu là bạn bè và đồng nghiệp cũ. Khi có một khách nam đặt lịch qua mạng, vì chồng hơi e ngại và cũng sắp đi công tác cả tuần, Sora định lấy cớ lỗi hệ thống để hủy lịch.\r\nTuy nhiên, lúc chồng cô vắng nhà, gã đàn ông sống ở chung cư bên cạnh vẫn tìm đến, phớt lờ lời xin lỗi và ép cô phải thực hiện mát-xa cho hắn.\r\nDùng lời đe dọa sẽ viết đánh giá xấu tố tiệm lừa đảo, hắn liên tục uy hiếp, khống chế và cưỡng ép Sora sục cặc cho hắn, bú cặc cho hắn và cho hắn đụ cô! Những ngày sau đó, tên hàng xóm vẫn liên tục ghé qua tiệm của Sora để đụ cô, lần nào hắn cũng bắn tinh vào ngập trong tử cung của cô. Đều đặn như này thì có lẽ Sora sẽ sớm mang thai con của hắn, nhưng hắn lại không muốn chịu trách nhiệm. Vì vậy hắn ta đã chỉ cho Sora một cách, đó là để cô gạ chồng bắn t...",
+    "actress": "Sora Komatsu",
+    "date": null,
+    "extracted_at": "2026-12-29T06:55:08Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03278.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/K0Pzf6pxejd/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03278.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/K0Pzf6pxejd/s2"
+      }
+    }
   }
 ];
