@@ -104951,5 +104951,37 @@
         "embed_url": "https://play.vlstream.net/embed/K0Pzf6pxejd/s2"
       }
     }
+  },
+  {
+    "id": "3279",
+    "title": "Cô giáo mê truyện sắc tình của anh lao công trẻ",
+    "source_url": "https://vlxx.luxe/video/co-giao-me-truyen-sac-tinh-cua-anh-lao-cong-tre/3279/",
+    "thumbnail": "https://vlxx.luxe/img/3279.jpg",
+    "ribbon": "Vietsub",
+    "views": 36500,
+    "likes": 74,
+    "dislikes": 19,
+    "rating": 80.0,
+    "video_code": "ADN-216",
+    "description": "Eri là một nữ giáo viên yêu thích văn học thời kỳ Đại Chính và sắp kết hôn với một đồng nghiệp cùng trường. Trong khi chồng sắp cưới của Eri đang tìm kiếm công việc mới để ổn định kinh tế trước khi kết hôn, Eri lại quen biết với Ukai - một nhân viên tạp vụ tại trường, đồng thời cũng là tác giả viết tiểu thuyết sắc tình.\r\nKhi biết Eri tò mò về việc viết lách nhưng chưa biết phải bắt đầu từ đâu, Ukai gợi ý cô nên tự tạo trải nghiệm để lấy đó làm chất liệu sáng tác. Nhân lúc vắng người, Ukai liền cưỡng dâm Eri bất chấp sự phản kháng của cô.\r\nTheo thời gian, từ chỗ bị cưỡng ép, Eri dần bị cuốn sâu vào tình dục và nảy sinh một thứ cảm xúc gắn bó với Ukai. Trong khi đó, chồng sắp cưới của Eri vừa trúng tuyển vào một công ty đầu tư, nỗ lực để có mức lương tốt hơn, lên kế hoạch kết hôn và có con với cô. Anh ta đâu ngờ được, người vợ sắp cưới mà mình yêu thương hết mực đang ngày ngày đón nhận từng đợt \"hạt giống\" của người đàn ông khác...",
+    "actress": "Saeko Matsushita",
+    "date": null,
+    "extracted_at": "2026-12-30T05:58:33Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03279.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/aJP860JLrMb/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03279.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/aJP860JLrMb/s2"
+      }
+    }
   }
 ]
