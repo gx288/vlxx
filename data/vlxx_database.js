@@ -104983,5 +104983,37 @@ window.vlxx_data = [
         "embed_url": "https://play.vlstream.net/embed/aJP860JLrMb/s2"
       }
     }
+  },
+  {
+    "id": "3280",
+    "title": "Phát hiện chồng ngoại tình, vợ địt nhau với em chồng",
+    "source_url": "https://vlxx.luxe/video/phat-hien-chong-ngoai-tinh-vo-dit-nhau-voi-em-chong/3280/",
+    "thumbnail": "https://vlxx.luxe/img/3280.jpg",
+    "ribbon": "Vietsub",
+    "views": 3,
+    "likes": 0,
+    "dislikes": 0,
+    "rating": 100.0,
+    "video_code": "Miyu Imai",
+    "description": "Vài năm sau khi kết hôn, vợ chồng Miyu gần như không còn nói chuyện với nhau, thậm chí chồng cô còn thường xuyên về nhà với mùi nước hoa phụ nữ trên người.\r\nMột ngày nọ, anh chồng Makoto đến ở nhờ nhà vợ chồng Miyu trong thời gian đi công tác. Khác với người chồng vô tâm, Makoto là một người vô cùng chân thành và dịu dàng, khiến Miyu không kìm được lòng mình mà lén vào phòng của anh chồng, lén cởi đồ của anh chồng ra, rồi lén đút con cặc của anh chồng vào trong lồn mình mà nhấp!\r\nMakoto tỉnh dậy thì phát hiện em dâu đang nhấp trên con cặc của mình! Tuy biết chuyện này là sai trái, nhưng Miyu thực sự quá quyến rũ, khiến anh không kìm được cũng bắt đầu hòa nhịp cùng cô...",
+    "actress": "DLDSS-588",
+    "date": null,
+    "extracted_at": "2027-01-01T06:31:37Z",
+    "servers": {
+      "#1": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s1/03280.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/bDaaBcX2Ali/s1"
+      },
+      "#2": {
+        "type": "hls",
+        "url": "https://rr3---sn-8pxuuxa-i5ozr.gooqlevideo.com/manifest-s2/03280.vl",
+        "status": "live",
+        "durability": "stable",
+        "embed_url": "https://play.vlstream.net/embed/bDaaBcX2Ali/s2"
+      }
+    }
   }
 ];
